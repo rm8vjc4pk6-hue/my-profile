@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自己紹介ページ</title>
+
+<style>
+body {
+  font-family: sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.profile {
+  background: white;
+  max-width: 450px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px #0001;
+}
+
+h1 {
+  color: #3978c6;
+}
+
+.icon {
+  font-size: 65px;
+}
+
+p {
+  line-height: 2;
+}
+
+button {
+  background: #3978c6;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="profile">
+  <div class="icon">👋</div>
+  <h1>My Profile</h1>
+
+  <h2>こんにちは！</h2>
+  <p>
+    ZEN大学に通う大学1年生です。<br>
+    趣味はゲームや漫画です。<br>
+    Web制作やAIにも興味があります。
+  </p>
+
+  <h2>好きなこと</h2>
+  <p>🎮 ゲーム<br>
+     📚 小説<br>
+     💻 パソコン・AI</p>
+
+  <button onclick="showMessage()">
+    クリックしてね！
+  </button>
+
+  <p id="message"></p>
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("message").innerText =
+    "見てくれてありがとうございます！";
+}
+</script>
+
+</body>
+</html>
